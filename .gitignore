@@ -1,0 +1,26 @@
+# ========== 通用 ==========
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.log
+
+# ========== IDE / 编辑器 ==========
+.vscode/
+.idea/
+*.iml
+
+# ========== 前端 (pickglow) ==========
+pickglow/node_modules/
+pickglow/dist/
+pickglow/.env.local
+pickglow/.env.*.local
+
+# ========== 后端 (pickglowBackend) ==========
+pickglowBackend/target/
+pickglowBackend/*.class
+pickglowBackend/*.jar
+pickglowBackend/*.war
+pickglowBackend/.classpath
+pickglowBackend/.project
+pickglowBackend/.settings/
